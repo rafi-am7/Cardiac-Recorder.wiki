@@ -1,5 +1,6 @@
-###  Consider the  situation  of  someone  who  needs  to  monitor their  blood  pressure and  heart  rate  data. Make  a  simple,  attractive,  intuitive,  Android  mobile  app  to  track  this  data.  Let  us  call  this  app:  'Cardiac Recorder'. 
+Consider the  situation  of  someone  who  needs  to  monitor their  blood  pressure and  heart  rate  data. Make  a  simple,  attractive,  intuitive,  Android  mobile  app  to  track  this  data.  Let  us  call  this  app:  'Cardiac Recorder'. 
 Specifically, each measurement has the following fields: 
+
 * date measured (presented in dd-mm-yyyy format) 
 * time measured (presented in hh:mm format) 
 * systolic pressure in mm Hg (non-negative integer) 
@@ -7,7 +8,7 @@ Specifically, each measurement has the following fields:
 * heart rate in beats per minute (non-negative integer) 
 * comment (textual, up to 20 characters) 
 
-### Only the comment field may be left blank for a measurement. 
+Only the comment field may be left blank for a measurement. 
 The app should allow the user to: 
 *  show a list of measurements 
 *  add a new measurement (which always appends to the bottom end of the list) 
