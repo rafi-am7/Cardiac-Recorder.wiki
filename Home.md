@@ -1,4 +1,4 @@
-## ### Welcome to the Cardiac-Recorder wiki!
+# Welcome to the Cardiac-Recorder wiki!
 
 ## Introduction
 ‘Cardiac Recorder’ is a platform where we update the data of Blood pressure and heart rate. We can also update and delete those records.
