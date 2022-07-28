@@ -1,0 +1,1 @@
+![Story Board Seqence of Cardiac Recorder](https://user-images.githubusercontent.com/70595051/181579329-06a503ac-a2c9-4f12-b0ec-58299d16ce93.png)
